@@ -1,0 +1,20 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Video Shorts 3D</title>
+<style>
+/* Taruh Montserrat-ExtraBold.ttf (OFL) di fonts/ untuk tampilan asli; tanpa file itu caption jatuh ke sans-serif */
+@font-face{font-family:Cap;src:local("Montserrat ExtraBold"),local("Montserrat-ExtraBold"),url(fonts/Montserrat-ExtraBold.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:relative;width:100vw;height:100vh}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block}
+#ui{position:absolute;inset:0;pointer-events:none;font-family:Cap,sans-serif}
+/* caption: putih polos, TANPA stroke/shadow (aturan pengguna) */
+#cap{position:absolute;left:0;right:0;top:70%;transform:translateY(-50%);text-align:center;color:#fff;
+  font-size:calc(100vw*0.085);letter-spacing:-0.01em;line-height:1}
+#cap span{display:inline-block}
+.lab{position:absolute;color:#fff;text-align:center;white-space:nowrap;transform:translate(-50%,-50%)}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="stage"><canvas id="gl"></canvas><div id="ui"><div id="labs"></div><div id="cap"></div></div></div>
+<script type="module" src="src/main.js"></script>
+</body></html>

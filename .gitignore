@@ -1,0 +1,14 @@
+*.bak
+*.bak*
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store
+Thumbs.db
+*.mp4
+*.mov
+*.mkv
+*.wav
+!skills/*/assets/sfx/*.wav
+out/
+tmp/
