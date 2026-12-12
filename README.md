@@ -5,7 +5,6 @@ Skill Claude Code untuk produksi video dengan kode.
 | Isi | Fungsi |
 |---|---|
 | `skills/artprian-2-5d-animation` | Artprian-2.5D animation: Shorts 9:16 Three.js, tokoh 2D badan tongkat di set 3D toon, kerumunan sprite, kit kamera, lint dan QA |
-| `examples/` | Kode proyek asli (Netanyahu Reels, Kim Jong Un) sebagai contoh struktur, tanpa footage. Bukan skill |
 
 ## Pasang skill
 
